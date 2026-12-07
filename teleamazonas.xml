@@ -3,63 +3,6 @@
   <channel id="teleamazonas.ec">
     <display-name>Teleamazonas</display-name>
   </channel>
-  <programme channel="teleamazonas.ec" start="20261206011500 -0500" stop="20261206024500 -0500">
-    <title>Aída</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261206024500 -0500" stop="20261206033000 -0500">
-    <title>24 Horas</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261206033000 -0500" stop="20261206040000 -0500">
-    <title>Geeks</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261206040000 -0500" stop="20261206043000 -0500">
-    <title>Tres Patines</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261206043000 -0500" stop="20261206050000 -0500">
-    <title>La Cocina del Chef</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261206050000 -0500" stop="20261206060000 -0500">
-    <title>Documentales de Animales</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261206060000 -0500" stop="20261206063000 -0500">
-    <title>Sinfonía de Motores</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261206063000 -0500" stop="20261206070000 -0500">
-    <title>Misa dominical</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261206070000 -0500" stop="20261206090000 -0500">
-    <title>Tventas</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261206090000 -0500" stop="20261206093000 -0500">
-    <title>Salud 360</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261206093000 -0500" stop="20261206113000 -0500">
-    <title>Yo soy Betty, la fea</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261206120000 -0500" stop="20261206123000 -0500">
-    <title>El impacto de el niño</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261206123000 -0500" stop="20261206140000 -0500">
-    <title>Hotel para Perros</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261206160000 -0500" stop="20261206173000 -0500">
-    <title>Rio 2</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261206173000 -0500" stop="20261206190000 -0500">
-    <title>Ice Age 4 Continental Drift</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261206190000 -0500" stop="20261206200500 -0500">
-    <title>Teleamazonas Noticias Estelar</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261206200500 -0500" stop="20261206210500 -0500">
-    <title>Día a día</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261206210500 -0500" stop="20261206234500 -0500">
-    <title>John Wick Capítulo 4</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261206234500 -0500" stop="20261207001500 -0500">
-    <title>Sinfonía de Motores</title>
-  </programme>
   <programme channel="teleamazonas.ec" start="20261207010000 -0500" stop="20261207014500 -0500">
     <title>Día a día</title>
   </programme>
@@ -146,5 +89,83 @@
   </programme>
   <programme channel="teleamazonas.ec" start="20261208230000 -0500" stop="20261209000000 -0500">
     <title>Pasión y Poder</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261209000000 -0500" stop="20261209011500 -0500">
+    <title>Escape Perfecto</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261209020000 -0500" stop="20261209024500 -0500">
+    <title>Yo soy tu madre</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261209040000 -0500" stop="20261209044500 -0500">
+    <title>24 horas - 3ra emisión</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261209044500 -0500" stop="20261209083000 -0500">
+    <title>Teleamazonas Noticias Matinal</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261209083000 -0500" stop="20261209110000 -0500">
+    <title>EsTAmañana</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261209110000 -0500" stop="20261209120000 -0500">
+    <title>Como dice el dicho</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261209120000 -0500" stop="20261209140000 -0500">
+    <title>Teleamazonas Noticias Central</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261209140000 -0500" stop="20261209153000 -0500">
+    <title>Mi corazón es tuyo</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261209153000 -0500" stop="20261209170000 -0500">
+    <title>Porque El Amor Manda</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261209180000 -0500" stop="20261209190000 -0500">
+    <title>100 Ecuatorianos dicen</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261209190000 -0500" stop="20261209200000 -0500">
+    <title>Teleamazonas Noticias Estelar</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261209200000 -0500" stop="20261209213000 -0500">
+    <title>Escape Perfecto</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261209213000 -0500" stop="20261209223000 -0500">
+    <title>Pecados y rosas</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261209223000 -0500" stop="20261209230000 -0500">
+    <title>El After</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261209230000 -0500" stop="20261210000000 -0500">
+    <title>Pasión y Poder</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261210000000 -0500" stop="20261210011500 -0500">
+    <title>Escape Perfecto</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261210020000 -0500" stop="20261210021500 -0500">
+    <title>Yo soy tu madre</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261210021500 -0500" stop="20261210024500 -0500">
+    <title>Yo soy tu madre</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261210030000 -0500" stop="20261210031500 -0500">
+    <title>Derbez en cuando</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261210040000 -0500" stop="20261210044500 -0500">
+    <title>24 horas - 3ra emisión</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261210044500 -0500" stop="20261210083000 -0500">
+    <title>Teleamazonas Noticias Matinal</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261210083000 -0500" stop="20261210110000 -0500">
+    <title>EsTAmañana</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261210110000 -0500" stop="20261210120000 -0500">
+    <title>Como dice el dicho</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261210120000 -0500" stop="20261210140000 -0500">
+    <title>Teleamazonas Noticias Central</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261210140000 -0500" stop="20261210153000 -0500">
+    <title>Mi corazón es tuyo</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261210153000 -0500" stop="20261210170000 -0500">
+    <title>Porque El Amor Manda</title>
   </programme>
 </tv>
