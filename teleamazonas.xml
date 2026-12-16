@@ -3,51 +3,6 @@
   <channel id="teleamazonas.ec">
     <display-name>Teleamazonas</display-name>
   </channel>
-  <programme channel="teleamazonas.ec" start="20261215000000 -0500" stop="20261215011500 -0500">
-    <title>Masterchef Ecuador</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261215020000 -0500" stop="20261215024500 -0500">
-    <title>Juana la virgen</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261215040000 -0500" stop="20261215044500 -0500">
-    <title>Teleamazonas Noticias Estelar</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261215044500 -0500" stop="20261215083000 -0500">
-    <title>Teleamazonas Noticias Matinal</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261215083000 -0500" stop="20261215110000 -0500">
-    <title>EsTAmañana</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261215110000 -0500" stop="20261215120000 -0500">
-    <title>Como dice el dicho</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261215120000 -0500" stop="20261215140000 -0500">
-    <title>Teleamazonas Noticias Central</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261215140000 -0500" stop="20261215153000 -0500">
-    <title>Mi corazón es tuyo</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261215153000 -0500" stop="20261215163000 -0500">
-    <title>Porque El Amor Manda</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261215180000 -0500" stop="20261215190000 -0500">
-    <title>100 Ecuatorianos dicen</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261215190000 -0500" stop="20261215200000 -0500">
-    <title>Teleamazonas Noticias Estelar</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261215200000 -0500" stop="20261215213000 -0500">
-    <title>Masterchef Ecuador</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261215213000 -0500" stop="20261215223000 -0500">
-    <title>Pecados y rosas</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261215223000 -0500" stop="20261215230000 -0500">
-    <title>El After</title>
-  </programme>
-  <programme channel="teleamazonas.ec" start="20261215230000 -0500" stop="20261216000000 -0500">
-    <title>Pasión y Poder</title>
-  </programme>
   <programme channel="teleamazonas.ec" start="20261216000000 -0500" stop="20261216011500 -0500">
     <title>Masterchef Ecuador</title>
   </programme>
@@ -140,5 +95,92 @@
   </programme>
   <programme channel="teleamazonas.ec" start="20261217230000 -0500" stop="20261218000000 -0500">
     <title>Pasión y Poder</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261218000000 -0500" stop="20261218011500 -0500">
+    <title>Masterchef Ecuador</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261218020000 -0500" stop="20261218024500 -0500">
+    <title>Juana la virgen</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261218040000 -0500" stop="20261218044500 -0500">
+    <title>Teleamazonas Noticias Estelar</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261218044500 -0500" stop="20261218083000 -0500">
+    <title>Teleamazonas Noticias Matinal</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261218083000 -0500" stop="20261218110000 -0500">
+    <title>EsTAmañana</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261218110000 -0500" stop="20261218120000 -0500">
+    <title>Como dice el dicho</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261218120000 -0500" stop="20261218140000 -0500">
+    <title>Teleamazonas Noticias Central</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261218140000 -0500" stop="20261218153000 -0500">
+    <title>Mi corazón es tuyo</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261218153000 -0500" stop="20261218170000 -0500">
+    <title>Porque El Amor Manda</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261218180000 -0500" stop="20261218190000 -0500">
+    <title>100 Ecuatorianos dicen</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261218190000 -0500" stop="20261218200000 -0500">
+    <title>Teleamazonas Noticias Estelar</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261218200000 -0500" stop="20261218213000 -0500">
+    <title>Masterchef Ecuador</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261218213000 -0500" stop="20261218223000 -0500">
+    <title>Pecados y rosas</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261218223000 -0500" stop="20261218230000 -0500">
+    <title>Deporte Total</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261218230000 -0500" stop="20261218231500 -0500">
+    <title>Pasión y Poder</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261218231500 -0500" stop="20261219000000 -0500">
+    <title>Pasión y Poder</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261219000000 -0500" stop="20261219011500 -0500">
+    <title>Masterchef Ecuador</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261219020000 -0500" stop="20261219024500 -0500">
+    <title>Juana la virgen</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261219040000 -0500" stop="20261219043000 -0500">
+    <title>Tres Patines</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261219043000 -0500" stop="20261219050000 -0500">
+    <title>Documentales de Animales</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261219050000 -0500" stop="20261219060000 -0500">
+    <title>Documentales de Animales</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261219060000 -0500" stop="20261219070000 -0500">
+    <title>Como dice el dicho</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261219070000 -0500" stop="20261219090000 -0500">
+    <title>Tventas</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261219110000 -0500" stop="20261219120000 -0500">
+    <title>A confirmar</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261219120000 -0500" stop="20261219133000 -0500">
+    <title>Largometraje</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261219133000 -0500" stop="20261219140000 -0500">
+    <title>Cine</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261219140000 -0500" stop="20261219153000 -0500">
+    <title>Cine</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261219153000 -0500" stop="20261219170000 -0500">
+    <title>Cine</title>
+  </programme>
+  <programme channel="teleamazonas.ec" start="20261219170000 -0500" stop="20261219190000 -0500">
+    <title>Sábados de cine</title>
   </programme>
 </tv>
